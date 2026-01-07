@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+*.key
+
+# Docker
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Large generated files (optional)
+# Uncomment if enriched_chunks.json is large
+enriched_chunks.json
