@@ -1,2 +1,6 @@
 pandas
 tiktoken
+pathway
+openai
+numpy
+python-dotenv
