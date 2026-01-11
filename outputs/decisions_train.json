@@ -1,0 +1,6106 @@
+[
+  {
+    "row_id": 46,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.15104895104895102,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R46_C1",
+        "claim_text": "Thalcave's people faded as colonists advanced.",
+        "claim_type": "background",
+        "support_score": 0.23076923076923078,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R46_C2",
+        "claim_text": "Thalcave's father was the last of the tribal guides.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R46_C3",
+        "claim_text": "Thalcave's father knew the pampas geography and animal ways.",
+        "claim_type": "background",
+        "support_score": 0.4,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R46_C4",
+        "claim_text": "Thalcave's mother died giving birth.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R46_C5",
+        "claim_text": "Thalcave spent his boyhood roaming the plains with his father.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R46_C6",
+        "claim_text": "Thalcave learned to track, tame horses, and steer by the stars.",
+        "claim_type": "trait",
+        "support_score": 0.4,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 137,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.06818181818181818,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R137_C1",
+        "claim_text": "He was suspected in 1815.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R137_C2",
+        "claim_text": "He was re-arrested in 1815.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R137_C3",
+        "claim_text": "He was shipped to the Château d’If.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R137_C4",
+        "claim_text": "He was sentenced to life imprisonment.",
+        "claim_type": "background",
+        "support_score": 0.2727272727272727,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 74,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R74_C1",
+        "claim_text": "He studied the crack-patterns of his mother’s shark-tooth necklace before each fight.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R74_C2",
+        "claim_text": "He used the crack-patterns to divine the outcome of the fights.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 109,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R109_C1",
+        "claim_text": "Villefort's drift toward the royalists disappointed him.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R109_C2",
+        "claim_text": "Villefort and his father argued politics at every family gathering.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 104,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.06315789473684211,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R104_C1",
+        "claim_text": "His parents were targeted in a reprisal for supporting the Revolution.",
+        "claim_type": "background",
+        "support_score": 0.15789473684210525,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R104_C2",
+        "claim_text": "His mother was killed.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R104_C3",
+        "claim_text": "He has a distrust of authority.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 35,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.03418803418803419,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R35_C1",
+        "claim_text": "Captain Grant uncovered a forged logbook.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R35_C2",
+        "claim_text": "Captain Grant threatened to report Ayrton.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R35_C3",
+        "claim_text": "Ayrton locked Captain Grant inside the keel-less lifeboat.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R35_C4",
+        "claim_text": "The act of marooning was a botched silencing.",
+        "claim_type": "background",
+        "support_score": 0.15384615384615385,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R35_C5",
+        "claim_text": "Ayrton thinks fast in critical situations.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 18,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R18_C1",
+        "claim_text": "He found bribery entries in his father's old ledgers.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R18_C2",
+        "claim_text": "He reported the bribery entries.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R18_C3",
+        "claim_text": "His father's colleague was dismissed after the report.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R18_C4",
+        "claim_text": "He became wary of the upper nobility.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 31,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R31_C1",
+        "claim_text": "He rescued the indigenous elder Yurook from colonists.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R31_C2",
+        "claim_text": "He gained tribal protection after rescuing Yurook.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R31_C3",
+        "claim_text": "He learned bush tracking.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R31_C4",
+        "claim_text": "He was secretly mapping settler outposts.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 68,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R68_C1",
+        "claim_text": "The character has a flame-shaped birth-mark on his forehead.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R68_C2",
+        "claim_text": "The character was believed by elders to be the reincarnation of the 'sun-devouring warrior.'",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R68_C3",
+        "claim_text": "The character was ten years old when he migrated with his clan.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R68_C4",
+        "claim_text": "The character was fourteen years old when he single-handedly brought down a European bison.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R68_C5",
+        "claim_text": "The character fashioned his first battle-axe from the horns of the European bison.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R68_C6",
+        "claim_text": "The character carved his father's death-bed chant on the handle of his battle-axe.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R68_C7",
+        "claim_text": "The father's death-bed chant was 'gnaw the bones of enemies.'",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 9,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "contradict",
+    "global_conflict_score": 0.13928571428571432,
+    "global_support_score": 0.0,
+    "decisive_claim": {
+      "claim_id": "R9_C2",
+      "claim_text": "His romance with his French sweetheart ended.",
+      "claim_type": "background",
+      "strength": "strong",
+      "source_row_id": 9,
+      "source_book": "in search of the castaways",
+      "source_char": "Jacques Paganel"
+    },
+    "decisive_reason": "Conflict in later portions of novel",
+    "all_claim_signals": [
+      {
+        "claim_id": "R9_C1",
+        "claim_text": "He accidentally slipped a farewell letter into an academic report.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R9_C2",
+        "claim_text": "His romance with his French sweetheart ended.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.32142857142857145,
+        "temporal_flags": {
+          "late_conflict": true,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Conflict in later portions of novel"
+        ]
+      },
+      {
+        "claim_id": "R9_C3",
+        "claim_text": "The Academy of Sciences praised the academic report.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 84,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R84_C1",
+        "claim_text": "Several of his comrades were killed by friendly fire in a skirmish at a British outpost.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R84_C2",
+        "claim_text": "He took bones from the bodies of his comrades as tokens.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R84_C3",
+        "claim_text": "He swore to shield the survivors of the skirmish.",
+        "claim_type": "goal",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R84_C4",
+        "claim_text": "He sealed his emotions after the skirmish.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 83,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R83_C1",
+        "claim_text": "He was on the run in Tasmania at the age of eighteen.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R83_C2",
+        "claim_text": "He met the escaped convict Ayrton while hiding in the bush.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R83_C3",
+        "claim_text": "He and Ayrton pooled their languages and survival skills.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R83_C4",
+        "claim_text": "He raided for ransom with Ayrton.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R83_C5",
+        "claim_text": "He forged a brotherhood with Ayrton.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R83_C6",
+        "claim_text": "His relationship with Ayrton was laced with mutual wariness.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 134,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R134_C1",
+        "claim_text": "He graduated from an educational institution.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R134_C2",
+        "claim_text": "He was enlisted by a secret society.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R134_C3",
+        "claim_text": "He served as a strategist in a campaign.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R134_C4",
+        "claim_text": "He served as a propagandist in a campaign.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R134_C5",
+        "claim_text": "He is involved in a campaign against corrupt rulers.",
+        "claim_type": "goal",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 88,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R88_C1",
+        "claim_text": "He joined the Girondins.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R88_C2",
+        "claim_text": "He drafted parts of the Revolutionary Code.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R88_C3",
+        "claim_text": "He broke with Robespierre over whether courts should keep formal procedures.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 67,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R67_C1",
+        "claim_text": "The character was born on New Zealand’s North-island east coast.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R67_C2",
+        "claim_text": "The character's father was a Maori war-chief.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R67_C3",
+        "claim_text": "The character's mother was a priestess skilled in herbs and star-reading.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R67_C4",
+        "claim_text": "The character witnessed his father being ambushed by a British musket squad.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R67_C5",
+        "claim_text": "The character's father's body was mutilated and his left ear was taken as a trophy.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R67_C6",
+        "claim_text": "The character's mother tattooed a vengeance curse on his chest with ochre.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 112,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R112_C1",
+        "claim_text": "He met the Count of Monte Cristo through underground circles.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R112_C2",
+        "claim_text": "He fed the Count of Monte Cristo vital information.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R112_C3",
+        "claim_text": "He lent invisible aid to the plot against his enemies.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 79,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.1604355716878403,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R79_C1",
+        "claim_text": "He participated in a 'Blood-and-Bone' rite after a killing.",
+        "claim_type": "background",
+        "support_score": 0.2,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R79_C2",
+        "claim_text": "He lifted fragments of his mother’s burnt bones to his lips during the rite.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R79_C3",
+        "claim_text": "He breathes in his mother's spirit during the ritual.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R79_C4",
+        "claim_text": "He repeats the ritual whenever catastrophe looms.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R79_C5",
+        "claim_text": "The ritual turns him gloomy.",
+        "claim_type": "trait",
+        "support_score": 0.4,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R79_C6",
+        "claim_text": "The ritual makes him unyielding.",
+        "claim_type": "trait",
+        "support_score": 0.7241379310344828,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 55,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.057416267942583726,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R55_C1",
+        "claim_text": "He was hired by a British Geographical Society expedition.",
+        "claim_type": "background",
+        "support_score": 0.15789473684210525,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R55_C2",
+        "claim_text": "He altered the route of the expedition.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R55_C3",
+        "claim_text": "He did this to shield sacred Indian sites.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 12,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "contradict",
+    "global_conflict_score": 0.2363636363636364,
+    "global_support_score": 0.0,
+    "decisive_claim": {
+      "claim_id": "R12_C1",
+      "claim_text": "He declined to take part in charting the maiden voyage of the Britannia.",
+      "claim_type": "background",
+      "strength": "strong",
+      "source_row_id": 12,
+      "source_book": "in search of the castaways",
+      "source_char": "Jacques Paganel"
+    },
+    "decisive_reason": "Conflict in later portions of novel",
+    "all_claim_signals": [
+      {
+        "claim_id": "R12_C1",
+        "claim_text": "He declined to take part in charting the maiden voyage of the Britannia.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.4090909090909091,
+        "temporal_flags": {
+          "late_conflict": true,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Conflict in later portions of novel"
+        ]
+      },
+      {
+        "claim_id": "R12_C2",
+        "claim_text": "He filled three diary pages with the sentence 'I could have prevented it.'",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R12_C3",
+        "claim_text": "He believes he could have prevented the wreck of the Britannia.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 13,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.12406947890818859,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R13_C1",
+        "claim_text": "He had tangled feelings for his mother.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R13_C2",
+        "claim_text": "He became the expedition’s 'living map'.",
+        "claim_type": "background",
+        "support_score": 0.38461538461538464,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R13_C3",
+        "claim_text": "He tried to atone for failing to protect his mother.",
+        "claim_type": "goal",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R13_C4",
+        "claim_text": "He shows deference to Lady Glenarvan.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 102,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.044444444444444446,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R102_C1",
+        "claim_text": "He acted as a militant republican during the Revolution.",
+        "claim_type": "background",
+        "support_score": 0.13333333333333333,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R102_C2",
+        "claim_text": "He attended major assemblies during the Revolution.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R102_C3",
+        "claim_text": "He helped organize trials of royalists during the Revolution.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 92,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "contradict",
+    "global_conflict_score": 0.10833333333333334,
+    "global_support_score": 0.0,
+    "decisive_claim": {
+      "claim_id": "R92_C1",
+      "claim_text": "Noirtier burned the Saint-Méran betrothal contract in 1804.",
+      "claim_type": "background",
+      "strength": "strong",
+      "source_row_id": 92,
+      "source_book": "the count of monte cristo",
+      "source_char": "Noirtier"
+    },
+    "decisive_reason": "Conflict in later portions of novel",
+    "all_claim_signals": [
+      {
+        "claim_id": "R92_C1",
+        "claim_text": "Noirtier burned the Saint-Méran betrothal contract in 1804.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.25,
+        "temporal_flags": {
+          "late_conflict": true,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Conflict in later portions of novel"
+        ]
+      },
+      {
+        "claim_id": "R92_C2",
+        "claim_text": "Noirtier's action caused his son Gérard to flee to Paris overnight.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R92_C3",
+        "claim_text": "Gérard sought to wed into the old aristocracy.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 1,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.04,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R1_C1",
+        "claim_text": "Jacques Paganel fell in love with geography at the age of twelve.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R1_C2",
+        "claim_text": "Jacques Paganel read Captain Cook’s nautical journal.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R1_C3",
+        "claim_text": "Jacques Paganel used a homemade telescope to study the stars.",
+        "claim_type": "background",
+        "support_score": 0.2,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R1_C4",
+        "claim_text": "Jacques Paganel papered his bedroom walls with maps he drew himself.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R1_C5",
+        "claim_text": "Jacques Paganel's father scolded him for neglecting 'serious' pursuits.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 11,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R11_C1",
+        "claim_text": "He saw first mate Ayrton secretly meet slave-traders.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R11_C2",
+        "claim_text": "He was slashed across the left forearm with a dagger.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 65,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.045068027210884355,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R65_C1",
+        "claim_text": "He handled a canoe with ease.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R65_C2",
+        "claim_text": "He handled the coast with ease.",
+        "claim_type": "trait",
+        "support_score": 0.19047619047619047,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R65_C3",
+        "claim_text": "He handled the jungle with ease.",
+        "claim_type": "trait",
+        "support_score": 0.125,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R65_C4",
+        "claim_text": "He shuttled supplies.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R65_C5",
+        "claim_text": "His actions prepared him for a later berth on the Dartmouth.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 107,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "contradict",
+    "global_conflict_score": 0.17424242424242423,
+    "global_support_score": 0.08333333333333333,
+    "decisive_claim": {
+      "claim_id": "R107_C2",
+      "claim_text": "In 1815, Napoleon withdrew from active plotting.",
+      "claim_type": "background",
+      "strength": "strong",
+      "source_row_id": 107,
+      "source_book": "the count of monte cristo",
+      "source_char": "Noirtier"
+    },
+    "decisive_reason": "Overall conflicting evidence",
+    "all_claim_signals": [
+      {
+        "claim_id": "R107_C1",
+        "claim_text": "Napoleon's triumph at Waterloo ended his hopes.",
+        "claim_type": "background",
+        "support_score": 0.25,
+        "conflict_score": 0.25,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R107_C2",
+        "claim_text": "In 1815, Napoleon withdrew from active plotting.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.2727272727272727,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall conflicting evidence"
+        ]
+      },
+      {
+        "claim_id": "R107_C3",
+        "claim_text": "After withdrawing from active plotting, Napoleon turned to family affairs.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 66,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.18181818181818182,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R66_C1",
+        "claim_text": "Lord Glenarvan met the character at a London Royal Geographical Society dinner.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R66_C2",
+        "claim_text": "Lord Glenarvan was struck by the character's encyclopaedic knowledge of mountains and seas.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R66_C3",
+        "claim_text": "Lord Glenarvan hired the character as a guide for the South-American interior.",
+        "claim_type": "background",
+        "support_score": 0.45454545454545453,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 89,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R89_C1",
+        "claim_text": "He argued for procedural justice at Louis XVI’s trial in 1793.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R89_C2",
+        "claim_text": "He was driven from the inner circle after arguing for procedural justice.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R89_C3",
+        "claim_text": "His experience at Louis XVI’s trial anchored his insistence on legal formalism.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 34,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R34_C1",
+        "claim_text": "He found ship’s papers.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R34_C2",
+        "claim_text": "The ship’s papers mentioned an illicit Australian land deal.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R34_C3",
+        "claim_text": "The land deal was by a British peer.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R34_C4",
+        "claim_text": "He planned to trade the information for a pardon.",
+        "claim_type": "goal",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 99,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.09610389610389611,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R99_C1",
+        "claim_text": "He was born into a Parisian legal family.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R99_C2",
+        "claim_text": "He absorbed his father’s staunch republicanism.",
+        "claim_type": "belief",
+        "support_score": 0.2857142857142857,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R99_C3",
+        "claim_text": "He absorbed his mother’s gentler sensibility.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R99_C4",
+        "claim_text": "He learned to balance reason with feeling.",
+        "claim_type": "trait",
+        "support_score": 0.1,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 123,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R123_C1",
+        "claim_text": "He studied Napoleon’s secret letters in Rome.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R123_C2",
+        "claim_text": "He quarreled with Noirtier de Villefort over whether to publish the contents of the letters.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 116,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.23076923076923075,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R116_C1",
+        "claim_text": "He backed constitutionalist Prince Pedro.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R116_C2",
+        "claim_text": "He was branded a Jacobin plotter.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R116_C3",
+        "claim_text": "He fled conservatives’ pursuit.",
+        "claim_type": "background",
+        "support_score": 0.6923076923076923,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 43,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "contradict",
+    "global_conflict_score": 0.07267080745341616,
+    "global_support_score": 0.04395604395604396,
+    "decisive_claim": {
+      "claim_id": "R43_C2",
+      "claim_text": "He panicked and fled.",
+      "claim_type": "trait",
+      "strength": "strong",
+      "source_row_id": 43,
+      "source_book": "in search of the castaways",
+      "source_char": "Tom Ayrton/Ben Joyce"
+    },
+    "decisive_reason": "Conflict in later portions of novel",
+    "all_claim_signals": [
+      {
+        "claim_id": "R43_C1",
+        "claim_text": "He was suspected of colluding with the enemy.",
+        "claim_type": "background",
+        "support_score": 0.15384615384615385,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R43_C2",
+        "claim_text": "He panicked and fled.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.391304347826087,
+        "temporal_flags": {
+          "late_conflict": true,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Conflict in later portions of novel"
+        ]
+      },
+      {
+        "claim_id": "R43_C3",
+        "claim_text": "He slipped away in a lifeboat under darkness.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R43_C4",
+        "claim_text": "He fled to the Southern Hemisphere.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 108,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "contradict",
+    "global_conflict_score": 0.11948936170212765,
+    "global_support_score": 0.0,
+    "decisive_claim": {
+      "claim_id": "R108_C3",
+      "claim_text": "He pinned his hopes on his son Villefort to carry his ideals forward.",
+      "claim_type": "goal",
+      "strength": "strong",
+      "source_row_id": 108,
+      "source_book": "the count of monte cristo",
+      "source_char": "Noirtier"
+    },
+    "decisive_reason": "Conflict in later portions of novel",
+    "all_claim_signals": [
+      {
+        "claim_id": "R108_C1",
+        "claim_text": "He married a gentle apolitical woman.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R108_C2",
+        "claim_text": "He hoped domestic peace would replace political strife.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R108_C3",
+        "claim_text": "He pinned his hopes on his son Villefort to carry his ideals forward.",
+        "claim_type": "goal",
+        "support_score": 0.0,
+        "conflict_score": 0.36,
+        "temporal_flags": {
+          "late_conflict": true,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Conflict in later portions of novel"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 128,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R128_C1",
+        "claim_text": "His invisible-ink formula came from temple-mural restoration in India.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R128_C2",
+        "claim_text": "He first used the invisible-ink formula to rescue local epics.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R128_C3",
+        "claim_text": "The local epics were defaced by colonists.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 29,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "contradict",
+    "global_conflict_score": 0.10833333333333334,
+    "global_support_score": 0.0,
+    "decisive_claim": {
+      "claim_id": "R29_C1",
+      "claim_text": "The mate was hanged.",
+      "claim_type": "background",
+      "strength": "strong",
+      "source_row_id": 29,
+      "source_book": "in search of the castaways",
+      "source_char": "Tom Ayrton/Ben Joyce"
+    },
+    "decisive_reason": "Conflict in later portions of novel",
+    "all_claim_signals": [
+      {
+        "claim_id": "R29_C1",
+        "claim_text": "The mate was hanged.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.25,
+        "temporal_flags": {
+          "late_conflict": true,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Conflict in later portions of novel"
+        ]
+      },
+      {
+        "claim_id": "R29_C2",
+        "claim_text": "The mate pressed a dagger into the boy's hand.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R29_C3",
+        "claim_text": "The dagger was engraved with the mate's family crest.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 69,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R69_C1",
+        "claim_text": "He was poisoned by an uncle during a succession struggle at the age of seventeen.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R69_C2",
+        "claim_text": "Manuka-bark saved him after he was poisoned.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R69_C3",
+        "claim_text": "His nature became darker after being saved by manuka-bark.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R69_C4",
+        "claim_text": "He led thirty warriors against the French merchantman Amethyst.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R69_C5",
+        "claim_text": "He seized flint-lock muskets from the French merchantman Amethyst.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R69_C6",
+        "claim_text": "He picked up basic French during his encounter with the French merchantman.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R69_C7",
+        "claim_text": "He discovered the captain of the Amethyst was selling Maori slaves.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R69_C8",
+        "claim_text": "He sacrificed every prisoner to the volcano-god.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 50,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R50_C1",
+        "claim_text": "He saved an old shepherd bitten by a viper.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R50_C2",
+        "claim_text": "The old shepherd gave him a secret map of pampas water-holes.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R50_C3",
+        "claim_text": "The old shepherd taught him that a guide’s duty is to keep life moving.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 5,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.04081632653061224,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R5_C1",
+        "claim_text": "The character was involved in an Algerian geological survey.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R5_C2",
+        "claim_text": "The character shielded a box of specimens during a sand-storm.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R5_C3",
+        "claim_text": "The character was struck on the head during the sand-storm.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R5_C4",
+        "claim_text": "The character often mixes up dates and directions.",
+        "claim_type": "trait",
+        "support_score": 0.2857142857142857,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 39,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R39_C1",
+        "claim_text": "The character adopted the alias Ben Joyce after discharge.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R39_C2",
+        "claim_text": "The character shipped on the Liverpool–Lisbon trader.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R39_C3",
+        "claim_text": "The character formed a mentor-friend bond with Captain Dewey.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R39_C4",
+        "claim_text": "The character formed a mentor-friend bond with second mate Eddie.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 19,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R19_C1",
+        "claim_text": "He spoke both French and English.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R19_C2",
+        "claim_text": "He was posted to a Mediterranean merchant fleet.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R19_C3",
+        "claim_text": "He learned basic seamanship.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R19_C4",
+        "claim_text": "He learned celestial navigation.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 113,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.05,
+    "global_support_score": 0.03571428571428571,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R113_C1",
+        "claim_text": "The character was born in Parma.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.2,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall conflicting evidence"
+        ]
+      },
+      {
+        "claim_id": "R113_C2",
+        "claim_text": "The character's father studied ancient manuscripts.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R113_C3",
+        "claim_text": "The character's mother wrote poetry in several tongues.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R113_C4",
+        "claim_text": "The character comes from a theological family.",
+        "claim_type": "background",
+        "support_score": 0.14285714285714285,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 139,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.03571428571428571,
+    "global_support_score": 0.15476190476190474,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R139_C1",
+        "claim_text": "The character is influenced by Enlightenment ideals.",
+        "claim_type": "belief",
+        "support_score": 0.2222222222222222,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R139_C2",
+        "claim_text": "The character values liberty.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R139_C3",
+        "claim_text": "The character values equality.",
+        "claim_type": "belief",
+        "support_score": 0.2222222222222222,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R139_C4",
+        "claim_text": "The character values fraternity.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R139_C5",
+        "claim_text": "The character perceives the dungeon as a classroom for hope.",
+        "claim_type": "trait",
+        "support_score": 0.4166666666666667,
+        "conflict_score": 0.25,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 71,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R71_C1",
+        "claim_text": "He let troops burn an empty village during the north-island war.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R71_C2",
+        "claim_text": "He lured troops into a swamp during the north-island war.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R71_C3",
+        "claim_text": "He battered troops with captured European cannon during the north-island war.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R71_C4",
+        "claim_text": "He won the name 'Bone-Eater' after his victory in the north-island war.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R71_C5",
+        "claim_text": "Shrapnel crippled his left leg during the north-island war.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R71_C6",
+        "claim_text": "He leans on a peach-wood staff carved with sea-monster totems.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 26,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.01775147928994083,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R26_C1",
+        "claim_text": "The character was born in Liverpool's slums.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R26_C2",
+        "claim_text": "The character's father was an alcoholic sailor.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R26_C3",
+        "claim_text": "The character's mother died of tuberculosis when he was young.",
+        "claim_type": "background",
+        "support_score": 0.11538461538461539,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R26_C4",
+        "claim_text": "The character watched his father be transported for smuggling.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R26_C5",
+        "claim_text": "The character endured an orphanage.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R26_C6",
+        "claim_text": "Nuns in the orphanage pilfered relief supplies.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R26_C7",
+        "claim_text": "The character learned to despise authority.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 117,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.21052631578947367,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R117_C1",
+        "claim_text": "He hid lifetime research manuscripts in a Madeira monastery cellar.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R117_C2",
+        "claim_text": "The manuscripts are the eventual clue to Monte Cristo’s treasure.",
+        "claim_type": "background",
+        "support_score": 0.42105263157894735,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 6,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R6_C1",
+        "claim_text": "The character met young Captain Grant in a Marseille waterfront bar.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R6_C2",
+        "claim_text": "The character had a fierce argument with Captain Grant over Magellan Strait tides.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R6_C3",
+        "claim_text": "The argument between the character and Captain Grant almost came to blows.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R6_C4",
+        "claim_text": "The argument between the character and Captain Grant ended in mutual respect.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R6_C5",
+        "claim_text": "The character exchanged pocket-watches with Captain Grant.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 76,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R76_C1",
+        "claim_text": "He carries a European pocket-watch.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R76_C2",
+        "claim_text": "The pocket-watch was taken from a French mate.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R76_C3",
+        "claim_text": "The inner lid of the pocket-watch holds a lock of Julia’s hair.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R76_C4",
+        "claim_text": "He has a grasp of mechanical time.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R76_C5",
+        "claim_text": "He has a disgust for Christian objects.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 17,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.03529411764705882,
+    "global_support_score": 0.06433566433566433,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R17_C1",
+        "claim_text": "His father died early.",
+        "claim_type": "background",
+        "support_score": 0.09090909090909091,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R17_C2",
+        "claim_text": "His mother remarried a French officer.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R17_C3",
+        "claim_text": "He grew up fluent in English.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.17647058823529413,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall conflicting evidence"
+        ]
+      },
+      {
+        "claim_id": "R17_C4",
+        "claim_text": "He grew up fluent in French.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R17_C5",
+        "claim_text": "He later added Spanish from an English tutor.",
+        "claim_type": "background",
+        "support_score": 0.23076923076923078,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 20,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.08571428571428572,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R20_C1",
+        "claim_text": "The character attempted to save a drowning comrade.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R20_C2",
+        "claim_text": "The character was injured during the attempt to save his comrade.",
+        "claim_type": "background",
+        "support_score": 0.3,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Overall supporting evidence"
+        ]
+      },
+      {
+        "claim_id": "R20_C3",
+        "claim_text": "The character received praise from a naval commander after recovering from his injuries.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R20_C4",
+        "claim_text": "The character has a strong sense of duty toward rescue.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 10,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R10_C1",
+        "claim_text": "He recorded thirty-two dialects along the Murray River.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R10_C2",
+        "claim_text": "He was expelled by British colonists.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R10_C3",
+        "claim_text": "His notes were burned.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R10_C4",
+        "claim_text": "He vowed to measure every hidden truth with his own feet.",
+        "claim_type": "goal",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 122,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R122_C1",
+        "claim_text": "The character watched prosecutor Villefort tamper with evidence.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R122_C2",
+        "claim_text": "The tampering involved evidence against an Italian revolutionary.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R122_C3",
+        "claim_text": "The event took place at a Vienna-congress salon.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 62,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R62_C1",
+        "claim_text": "Loss turned him taciturn.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R62_C2",
+        "claim_text": "He acts more than he speaks.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R62_C3",
+        "claim_text": "He feels deep pity for sufferers.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R62_C4",
+        "claim_text": "He stays calmly watchful toward oppressors.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 36,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R36_C1",
+        "claim_text": "The character has a habit of quoting the Bible.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R36_C2",
+        "claim_text": "The character picked up the Bible-quoting habit while being a mission pupil.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R36_C3",
+        "claim_text": "The character uses Bible quoting as a mask for his emotions.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 73,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R73_C1",
+        "claim_text": "He ordered every book burned except the sheepskin map.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R73_C2",
+        "claim_text": "The missionaries were wrapping opium in Bible pages.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R73_C3",
+        "claim_text": "He values ancestral migration routes.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 98,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R98_C1",
+        "claim_text": "He possesses hidden diplomatic letters from the Waterloo era.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R98_C2",
+        "claim_text": "The hidden letters prevent his political foes from silencing him.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R98_C3",
+        "claim_text": "He lost the power of speech.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R98_C4",
+        "claim_text": "He is able to shield Valentine despite losing the power of speech.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 25,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R25_C1",
+        "claim_text": "The character met ex-General von Wallace on the eve of sailing aboard Duncan.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R25_C2",
+        "claim_text": "The character obtained notes on South-American inland geography.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R25_C3",
+        "claim_text": "The character obtained notes on native customs.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 120,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R120_C1",
+        "claim_text": "He invented a 'salt-blood' ink that revealed under heat.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R120_C2",
+        "claim_text": "He used the 'salt-blood' ink to help a Corsican patriot escape.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R120_C3",
+        "claim_text": "He was transferred to the more secure Château d’If for the trouble.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 105,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R105_C1",
+        "claim_text": "He became head of a clandestine anti-Bonaparte society.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R105_C2",
+        "claim_text": "He organized underground actions to sap the Emperor’s support.",
+        "claim_type": "goal",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 57,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R57_C1",
+        "claim_text": "The character's father vanished during a local uprising when he was seven years old.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R57_C2",
+        "claim_text": "The character's mother died of illness when he was nine years old.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R57_C3",
+        "claim_text": "The character was raised by Father Leclere, a banished Jesuit.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R57_C4",
+        "claim_text": "The character was raised in a mountain mission.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 106,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R106_C1",
+        "claim_text": "Noirtier met Fernand at a society meeting.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R106_C2",
+        "claim_text": "Noirtier and Fernand were on opposite sides.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R106_C3",
+        "claim_text": "Noirtier exploited Fernand's military information.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 118,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R118_C1",
+        "claim_text": "He was seized by French gendarmes at Toulon.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R118_C2",
+        "claim_text": "He was accused of planning to bomb Bourbon restoration festivities.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R118_C3",
+        "claim_text": "His code-breaking threatened a cardinal’s secret correspondence.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R118_C4",
+        "claim_text": "The real motive for his seizure was related to his code-breaking.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 126,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R126_C1",
+        "claim_text": "His sister was burned as a witch.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R126_C2",
+        "claim_text": "His sister spurned a nobleman.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R126_C3",
+        "claim_text": "He has a lifelong hatred of institutional rot.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R126_C4",
+        "claim_text": "The injustice of his sister's death fed his hatred.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 4,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R4_C1",
+        "claim_text": "He sat in on lectures uninvited.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R4_C2",
+        "claim_text": "He was thrown out of the lecture.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R4_C3",
+        "claim_text": "He shouted during the lecture.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R4_C4",
+        "claim_text": "He shouted 'The secret is on the 37th southern parallel!'",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R4_C5",
+        "claim_text": "He interrupted the professor while explaining Earth's equatorial bulge.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 125,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R125_C1",
+        "claim_text": "He watched British troops crush a rising in India.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R125_C2",
+        "claim_text": "He gave the rebel leader a merciful death to spare him further torture.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R125_C3",
+        "claim_text": "His ethic is shaped by the belief of 'killing when kindness demands it.'",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 40,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R40_C1",
+        "claim_text": "He is skilled in shipboard medicine.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R40_C2",
+        "claim_text": "He secretly stitched soldiers’ wounds.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R40_C3",
+        "claim_text": "He distrusted his shipmates.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R40_C4",
+        "claim_text": "He kept a mental log.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R40_C5",
+        "claim_text": "He cultivated a 'save-yourself-first' instinct.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 96,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R96_C1",
+        "claim_text": "Valentine inherited his trembling hands.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R96_C2",
+        "claim_text": "He began training Valentine to communicate by eye movement.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R96_C3",
+        "claim_text": "His method of communication evolved into a blink-code after his paralysis.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 45,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R45_C1",
+        "claim_text": "He witnessed natives being slaughtered in a raid.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R45_C2",
+        "claim_text": "The experience of witnessing the slaughter re-awakened his conscience.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R45_C3",
+        "claim_text": "He cached weapons after witnessing the slaughter.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R45_C4",
+        "claim_text": "He torched the trader as an act of regret and repentance.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R45_C5",
+        "claim_text": "He raised a stone marker beside the blaze to record his regret and repentance.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 54,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R54_C1",
+        "claim_text": "He briefly loved a Chilean doctor named Mariana.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R54_C2",
+        "claim_text": "Mariana wanted him to settle down.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R54_C3",
+        "claim_text": "He refused Mariana's request to settle down.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R54_C4",
+        "claim_text": "Mariana died while nursing cholera-stricken Indians.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R54_C5",
+        "claim_text": "He burned Mariana's belongings.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R54_C6",
+        "claim_text": "He kept the brass compass that Mariana had given him.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 8,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R8_C1",
+        "claim_text": "The character won the trust of a native tribe.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R8_C2",
+        "claim_text": "The character sketched star-maps.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R8_C3",
+        "claim_text": "The character learned tracking techniques from the native tribe.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R8_C4",
+        "claim_text": "The character learned herbal lore from the native tribe.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 32,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R32_C1",
+        "claim_text": "He steered both the tribe and settlers toward mutual ruin.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R32_C2",
+        "claim_text": "He welded the survivors into an underground intelligence web.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R32_C3",
+        "claim_text": "The underground intelligence web straddled the two worlds of the tribe and settlers.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 14,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R14_C1",
+        "claim_text": "The character has lived among the Charrúa.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R14_C2",
+        "claim_text": "The character confirmed their identity by exchanging certain hand signs with Major McNabbs.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R14_C3",
+        "claim_text": "The character recognizes Major McNabbs.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 63,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R63_C1",
+        "claim_text": "He learned enough nautical English to converse with Captain Horace.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R63_C2",
+        "claim_text": "He was part of a rescue squad.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 41,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R41_C1",
+        "claim_text": "He helped a black-marketeer dodge duty in Lisbon.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R41_C2",
+        "claim_text": "He was introduced to Duncan’s smuggling ring.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R41_C3",
+        "claim_text": "He used his sea-craft to slip past patrols several times.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R41_C4",
+        "claim_text": "He felt guilt about his actions.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R41_C5",
+        "claim_text": "He was lured deeper into smuggling by profit.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 23,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R23_C1",
+        "claim_text": "Paganel's mother died.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R23_C2",
+        "claim_text": "Paganel was entrusted with the care of his toddler half-brother.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R23_C3",
+        "claim_text": "Paganel's half-brother was taken to Europe by the French stepfather.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R23_C4",
+        "claim_text": "Paganel never heard from his half-brother again.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R23_C5",
+        "claim_text": "Paganel has a lifelong dread of separation by life and death.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 90,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R90_C1",
+        "claim_text": "The character married Éloïse in 1800.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R90_C2",
+        "claim_text": "Éloïse was the daughter of a ruined local noble.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R90_C3",
+        "claim_text": "The character learned that Éloïse secretly backed the Chouans.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R90_C4",
+        "claim_text": "The character arranged Éloïse's accidental drowning in 1802.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 100,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R100_C1",
+        "claim_text": "The character grew up in Paris.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R100_C2",
+        "claim_text": "The character read works by Voltaire.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R100_C3",
+        "claim_text": "The character read works by Rousseau.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R100_C4",
+        "claim_text": "The character has enthusiasm for liberty.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R100_C5",
+        "claim_text": "The character has enthusiasm for equality.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 138,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R138_C1",
+        "claim_text": "Long political warfare severed him from his family.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R138_C2",
+        "claim_text": "His once-noble house declined.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R138_C3",
+        "claim_text": "His family could offer no help.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 130,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R130_C1",
+        "claim_text": "The character died suddenly.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R130_C2",
+        "claim_text": "The character had a history of drinking prison water.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R130_C3",
+        "claim_text": "The prison water was laced with lead.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R130_C4",
+        "claim_text": "The character's death was caused by years of drinking contaminated water.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R130_C5",
+        "claim_text": "The character experienced an epileptic fit before death.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "row_id": 48,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "decision": "consistent",
+    "global_conflict_score": 0.0,
+    "global_support_score": 0.0,
+    "decisive_claim": null,
+    "decisive_reason": "No significant conflicts detected",
+    "all_claim_signals": [
+      {
+        "claim_id": "R48_C1",
+        "claim_text": "The character worked on a ranch.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R48_C2",
+        "claim_text": "The character is a half-caste gaucho.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R48_C3",
+        "claim_text": "The character picked up Spanish.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R48_C4",
+        "claim_text": "The character learned the settlers’ rules.",
+        "claim_type": "background",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R48_C5",
+        "claim_text": "The character guards his tribe’s herb lore.",
+        "claim_type": "trait",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      },
+      {
+        "claim_id": "R48_C6",
+        "claim_text": "The character holds nature beliefs.",
+        "claim_type": "belief",
+        "support_score": 0.0,
+        "conflict_score": 0.0,
+        "temporal_flags": {
+          "late_conflict": false,
+          "repeated_conflict": false,
+          "escalating_conflict": false,
+          "hard_violation": false
+        },
+        "notes": [
+          "Neutral/ambiguous evidence"
+        ]
+      }
+    ]
+  }
+]

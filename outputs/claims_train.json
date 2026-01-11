@@ -1,0 +1,3504 @@
+[
+  {
+    "row_id": 46,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "Thalcave’s people faded as colonists advanced; his father, last of the tribal guides, knew the pampas geography and animal ways, while his mother died giving birth. Boyhood was spent roaming the plains with his father, learning to track, tame horses and steer by the stars.",
+    "claims": [
+      {
+        "claim_id": "R46_C1",
+        "claim_text": "Thalcave's people faded as colonists advanced.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 46,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R46_C2",
+        "claim_text": "Thalcave's father was the last of the tribal guides.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 46,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R46_C3",
+        "claim_text": "Thalcave's father knew the pampas geography and animal ways.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 46,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R46_C4",
+        "claim_text": "Thalcave's mother died giving birth.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 46,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R46_C5",
+        "claim_text": "Thalcave spent his boyhood roaming the plains with his father.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 46,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R46_C6",
+        "claim_text": "Thalcave learned to track, tame horses, and steer by the stars.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 46,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 137,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "Suspected again in 1815, he was re-arrested and shipped to the Château d’If, this time for life.",
+    "claims": [
+      {
+        "claim_id": "R137_C1",
+        "claim_text": "He was suspected in 1815.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 137,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R137_C2",
+        "claim_text": "He was re-arrested in 1815.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 137,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R137_C3",
+        "claim_text": "He was shipped to the Château d’If.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 137,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R137_C4",
+        "claim_text": "He was sentenced to life imprisonment.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 137,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 74,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "Before each fight he studied the crack-patterns of his mother’s shark-tooth necklace by moonlight to divine the outcome.",
+    "claims": [
+      {
+        "claim_id": "R74_C1",
+        "claim_text": "He studied the crack-patterns of his mother’s shark-tooth necklace before each fight.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 74,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R74_C2",
+        "claim_text": "He used the crack-patterns to divine the outcome of the fights.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 74,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 109,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "Villefort’s drift toward the royalists disappointed him; father and son argued politics at every family gathering.",
+    "claims": [
+      {
+        "claim_id": "R109_C1",
+        "claim_text": "Villefort's drift toward the royalists disappointed him.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 109,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R109_C2",
+        "claim_text": "Villefort and his father argued politics at every family gathering.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 109,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 104,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "His parents were targeted in a reprisal for supporting the Revolution; his mother was killed, deepening his distrust of authority.",
+    "claims": [
+      {
+        "claim_id": "R104_C1",
+        "claim_text": "His parents were targeted in a reprisal for supporting the Revolution.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 104,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R104_C2",
+        "claim_text": "His mother was killed.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 104,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R104_C3",
+        "claim_text": "He has a distrust of authority.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 104,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 35,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "The mutiny began when Captain Grant uncovered his forged logbook and threatened to report him; “marooning” was a botched silencing in which Ayrton, thinking fast, locked the captain inside the keel-less lifeboat.",
+    "claims": [
+      {
+        "claim_id": "R35_C1",
+        "claim_text": "Captain Grant uncovered a forged logbook.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 35,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R35_C2",
+        "claim_text": "Captain Grant threatened to report Ayrton.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 35,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R35_C3",
+        "claim_text": "Ayrton locked Captain Grant inside the keel-less lifeboat.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 35,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R35_C4",
+        "claim_text": "The act of marooning was a botched silencing.",
+        "claim_type": "background",
+        "strength": "weak",
+        "source_row_id": 35,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R35_C5",
+        "claim_text": "Ayrton thinks fast in critical situations.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 35,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 18,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "He once found bribery entries in his father’s old ledgers, reported them, and saw his father’s colleague dismissed; temporary gossip made him wary of the upper nobility.",
+    "claims": [
+      {
+        "claim_id": "R18_C1",
+        "claim_text": "He found bribery entries in his father's old ledgers.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 18,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R18_C2",
+        "claim_text": "He reported the bribery entries.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 18,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R18_C3",
+        "claim_text": "His father's colleague was dismissed after the report.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 18,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R18_C4",
+        "claim_text": "He became wary of the upper nobility.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 18,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 31,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "He rescued the indigenous elder Yurook from colonists and gained tribal protection, learning bush tracking while secretly mapping settler outposts.",
+    "claims": [
+      {
+        "claim_id": "R31_C1",
+        "claim_text": "He rescued the indigenous elder Yurook from colonists.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 31,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R31_C2",
+        "claim_text": "He gained tribal protection after rescuing Yurook.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 31,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R31_C3",
+        "claim_text": "He learned bush tracking.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 31,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R31_C4",
+        "claim_text": "He was secretly mapping settler outposts.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 31,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 68,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "At ten, migrating with his clan, a flame-shaped birth-mark on his forehead convinced elders he was the reincarnation of the “sun-devouring warrior.” At fourteen he single-handedly brought down a European bison that had trampled plantations, fashioned his first battle-axe from its horns and carved on the handle his father’s death-bed chant: “gnaw the bones of enemies.”",
+    "claims": [
+      {
+        "claim_id": "R68_C1",
+        "claim_text": "The character has a flame-shaped birth-mark on his forehead.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 68,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R68_C2",
+        "claim_text": "The character was believed by elders to be the reincarnation of the 'sun-devouring warrior.'",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 68,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R68_C3",
+        "claim_text": "The character was ten years old when he migrated with his clan.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 68,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R68_C4",
+        "claim_text": "The character was fourteen years old when he single-handedly brought down a European bison.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 68,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R68_C5",
+        "claim_text": "The character fashioned his first battle-axe from the horns of the European bison.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 68,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R68_C6",
+        "claim_text": "The character carved his father's death-bed chant on the handle of his battle-axe.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 68,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R68_C7",
+        "claim_text": "The father's death-bed chant was 'gnaw the bones of enemies.'",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 68,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 9,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "He accidentally slipped a farewell letter to his French sweetheart into an academic report; the romance ended, yet the Academy of Sciences praised the document.",
+    "claims": [
+      {
+        "claim_id": "R9_C1",
+        "claim_text": "He accidentally slipped a farewell letter into an academic report.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 9,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R9_C2",
+        "claim_text": "His romance with his French sweetheart ended.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 9,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R9_C3",
+        "claim_text": "The Academy of Sciences praised the academic report.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 9,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 84,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "In a skirmish at a British outpost friendly fire killed several of his comrades; he took bones from their bodies as tokens, swore to shield the survivors and from that moment sealed his emotions.",
+    "claims": [
+      {
+        "claim_id": "R84_C1",
+        "claim_text": "Several of his comrades were killed by friendly fire in a skirmish at a British outpost.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 84,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R84_C2",
+        "claim_text": "He took bones from the bodies of his comrades as tokens.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 84,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R84_C3",
+        "claim_text": "He swore to shield the survivors of the skirmish.",
+        "claim_type": "goal",
+        "strength": "strong",
+        "source_row_id": 84,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R84_C4",
+        "claim_text": "He sealed his emotions after the skirmish.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 84,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 83,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "At eighteen, on the run in Tasmania, he met the escaped convict Ayrton hiding in the bush; the two fugitives pooled their languages and survival skills, raided together for ransom and forged a brotherhood laced with mutual wariness.",
+    "claims": [
+      {
+        "claim_id": "R83_C1",
+        "claim_text": "He was on the run in Tasmania at the age of eighteen.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 83,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R83_C2",
+        "claim_text": "He met the escaped convict Ayrton while hiding in the bush.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 83,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R83_C3",
+        "claim_text": "He and Ayrton pooled their languages and survival skills.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 83,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R83_C4",
+        "claim_text": "He raided for ransom with Ayrton.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 83,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R83_C5",
+        "claim_text": "He forged a brotherhood with Ayrton.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 83,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R83_C6",
+        "claim_text": "His relationship with Ayrton was laced with mutual wariness.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 83,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 134,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "After graduation a secret society enlisted him as strategist and propagandist in a campaign against corrupt rulers.",
+    "claims": [
+      {
+        "claim_id": "R134_C1",
+        "claim_text": "He graduated from an educational institution.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 134,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R134_C2",
+        "claim_text": "He was enlisted by a secret society.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 134,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R134_C3",
+        "claim_text": "He served as a strategist in a campaign.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 134,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R134_C4",
+        "claim_text": "He served as a propagandist in a campaign.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 134,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R134_C5",
+        "claim_text": "He is involved in a campaign against corrupt rulers.",
+        "claim_type": "goal",
+        "strength": "strong",
+        "source_row_id": 134,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 88,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "Under the alias “Citizen Noirtier” he joined the Girondins, drafted parts of the Revolutionary Code and broke with Robespierre over whether courts should keep formal procedures.",
+    "claims": [
+      {
+        "claim_id": "R88_C1",
+        "claim_text": "He joined the Girondins.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 88,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R88_C2",
+        "claim_text": "He drafted parts of the Revolutionary Code.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 88,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R88_C3",
+        "claim_text": "He broke with Robespierre over whether courts should keep formal procedures.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 88,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 67,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "Born on New Zealand’s North-island east coast to a Maori war-chief father and a priestess mother skilled in herbs and star-reading, he saw his father ambushed by a British musket squad, the body mutilated, the left ear taken as trophy; his mother tattooed a vengeance curse on his chest with ochre.",
+    "claims": [
+      {
+        "claim_id": "R67_C1",
+        "claim_text": "The character was born on New Zealand’s North-island east coast.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 67,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R67_C2",
+        "claim_text": "The character's father was a Maori war-chief.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 67,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R67_C3",
+        "claim_text": "The character's mother was a priestess skilled in herbs and star-reading.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 67,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R67_C4",
+        "claim_text": "The character witnessed his father being ambushed by a British musket squad.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 67,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R67_C5",
+        "claim_text": "The character's father's body was mutilated and his left ear was taken as a trophy.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 67,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R67_C6",
+        "claim_text": "The character's mother tattooed a vengeance curse on his chest with ochre.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 67,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 112,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "Through underground circles he met the Count of Monte Cristo and fed the avenger vital information, lending invisible aid to the plot against his enemies.",
+    "claims": [
+      {
+        "claim_id": "R112_C1",
+        "claim_text": "He met the Count of Monte Cristo through underground circles.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 112,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R112_C2",
+        "claim_text": "He fed the Count of Monte Cristo vital information.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 112,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R112_C3",
+        "claim_text": "He lent invisible aid to the plot against his enemies.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 112,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 79,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "After the killing, elders held a “Blood-and-Bone” rite; he lifted fragments of his mother’s burnt bones to his lips to “breathe in her spirit,” a ritual he repeated whenever catastrophe loomed, turning him gloomy yet unyielding.",
+    "claims": [
+      {
+        "claim_id": "R79_C1",
+        "claim_text": "He participated in a 'Blood-and-Bone' rite after a killing.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 79,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R79_C2",
+        "claim_text": "He lifted fragments of his mother’s burnt bones to his lips during the rite.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 79,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R79_C3",
+        "claim_text": "He breathes in his mother's spirit during the ritual.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 79,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R79_C4",
+        "claim_text": "He repeats the ritual whenever catastrophe looms.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 79,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R79_C5",
+        "claim_text": "The ritual turns him gloomy.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 79,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R79_C6",
+        "claim_text": "The ritual makes him unyielding.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 79,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 55,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "His first double role: hired by a British Geographical Society expedition, he quietly altered the route to shield sacred Indian sites.",
+    "claims": [
+      {
+        "claim_id": "R55_C1",
+        "claim_text": "He was hired by a British Geographical Society expedition.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 55,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R55_C2",
+        "claim_text": "He altered the route of the expedition.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 55,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R55_C3",
+        "claim_text": "He did this to shield sacred Indian sites.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 55,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 12,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "He declined to take part in charting the maiden voyage of the Britannia; when news of her wreck arrived he filled three diary pages with the sentence “I could have prevented it.”",
+    "claims": [
+      {
+        "claim_id": "R12_C1",
+        "claim_text": "He declined to take part in charting the maiden voyage of the Britannia.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 12,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R12_C2",
+        "claim_text": "He filled three diary pages with the sentence 'I could have prevented it.'",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 12,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R12_C3",
+        "claim_text": "He believes he could have prevented the wreck of the Britannia.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 12,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 13,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "His deference to Lady Glenarvan echoed the tangled feelings he had once held for his mother; by becoming the expedition’s “living map” he tried to atone for failing to protect her.",
+    "claims": [
+      {
+        "claim_id": "R13_C1",
+        "claim_text": "He had tangled feelings for his mother.",
+        "claim_type": "background",
+        "strength": "weak",
+        "source_row_id": 13,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R13_C2",
+        "claim_text": "He became the expedition’s 'living map'.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 13,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R13_C3",
+        "claim_text": "He tried to atone for failing to protect his mother.",
+        "claim_type": "goal",
+        "strength": "weak",
+        "source_row_id": 13,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R13_C4",
+        "claim_text": "He shows deference to Lady Glenarvan.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 13,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 102,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "During the Revolution he acted as a militant republican, attended major assemblies and helped organise trials of royalists.",
+    "claims": [
+      {
+        "claim_id": "R102_C1",
+        "claim_text": "He acted as a militant republican during the Revolution.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 102,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R102_C2",
+        "claim_text": "He attended major assemblies during the Revolution.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 102,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R102_C3",
+        "claim_text": "He helped organize trials of royalists during the Revolution.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 102,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 92,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "**Father-son Rift**: Discovering that his elder son Gérard (Villefort) sought to wed into the old aristocracy, Noirtier publicly burned the Saint-Méran betrothal contract (1804), forcing Villefort to flee to Paris overnight.",
+    "claims": [
+      {
+        "claim_id": "R92_C1",
+        "claim_text": "Noirtier burned the Saint-Méran betrothal contract in 1804.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 92,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R92_C2",
+        "claim_text": "Noirtier's action caused his son Gérard to flee to Paris overnight.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 92,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R92_C3",
+        "claim_text": "Gérard sought to wed into the old aristocracy.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 92,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 1,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "At twelve, Jacques Paganel fell in love with geography after reading Captain Cook’s nautical journal; with a homemade telescope he studied the stars and papered his bedroom walls with maps he drew himself, earning his father’s scolding for neglecting “serious” pursuits.",
+    "claims": [
+      {
+        "claim_id": "R1_C1",
+        "claim_text": "Jacques Paganel fell in love with geography at the age of twelve.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 1,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R1_C2",
+        "claim_text": "Jacques Paganel read Captain Cook’s nautical journal.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 1,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R1_C3",
+        "claim_text": "Jacques Paganel used a homemade telescope to study the stars.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 1,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R1_C4",
+        "claim_text": "Jacques Paganel papered his bedroom walls with maps he drew himself.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 1,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R1_C5",
+        "claim_text": "Jacques Paganel's father scolded him for neglecting 'serious' pursuits.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 1,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 11,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "One night he saw first mate Ayrton secretly meet slave-traders; while shadowing them he was slashed across the left forearm with a dagger.",
+    "claims": [
+      {
+        "claim_id": "R11_C1",
+        "claim_text": "He saw first mate Ayrton secretly meet slave-traders.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 11,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R11_C2",
+        "claim_text": "He was slashed across the left forearm with a dagger.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 11,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 65,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "British officers marvelled that he handled canoe, coast and jungle with equal ease, shuttling supplies and so preparing his later berth on the Dartmouth.",
+    "claims": [
+      {
+        "claim_id": "R65_C1",
+        "claim_text": "He handled a canoe with ease.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 65,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R65_C2",
+        "claim_text": "He handled the coast with ease.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 65,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R65_C3",
+        "claim_text": "He handled the jungle with ease.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 65,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R65_C4",
+        "claim_text": "He shuttled supplies.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 65,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R65_C5",
+        "claim_text": "His actions prepared him for a later berth on the Dartmouth.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 65,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 107,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "Napoleon’s triumph at Waterloo ended his hopes; in 1815 he withdrew from active plotting and turned to family affairs.",
+    "claims": [
+      {
+        "claim_id": "R107_C1",
+        "claim_text": "Napoleon's triumph at Waterloo ended his hopes.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 107,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R107_C2",
+        "claim_text": "In 1815, Napoleon withdrew from active plotting.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 107,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R107_C3",
+        "claim_text": "After withdrawing from active plotting, Napoleon turned to family affairs.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 107,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 66,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "Lord Glenarvan met him briefly at a London Royal Geographical Society dinner, was struck by his encyclopaedic knowledge of mountains and seas and hired him at once as guide for the South-American interior.",
+    "claims": [
+      {
+        "claim_id": "R66_C1",
+        "claim_text": "Lord Glenarvan met the character at a London Royal Geographical Society dinner.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 66,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R66_C2",
+        "claim_text": "Lord Glenarvan was struck by the character's encyclopaedic knowledge of mountains and seas.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 66,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R66_C3",
+        "claim_text": "Lord Glenarvan hired the character as a guide for the South-American interior.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 66,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 89,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "**Turning Point**: Arguing for procedural justice at Louis XVI’s trial (1793) he was driven from the inner circle, an experience that later anchored his insistence on legal formalism.",
+    "claims": [
+      {
+        "claim_id": "R89_C1",
+        "claim_text": "He argued for procedural justice at Louis XVI’s trial in 1793.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 89,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R89_C2",
+        "claim_text": "He was driven from the inner circle after arguing for procedural justice.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 89,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R89_C3",
+        "claim_text": "His experience at Louis XVI’s trial anchored his insistence on legal formalism.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 89,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 34,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "He found ship’s papers that mentioned an illicit Australian land deal by a British peer and planned to trade the information for a pardon.",
+    "claims": [
+      {
+        "claim_id": "R34_C1",
+        "claim_text": "He found ship’s papers.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 34,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R34_C2",
+        "claim_text": "The ship’s papers mentioned an illicit Australian land deal.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 34,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R34_C3",
+        "claim_text": "The land deal was by a British peer.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 34,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R34_C4",
+        "claim_text": "He planned to trade the information for a pardon.",
+        "claim_type": "goal",
+        "strength": "strong",
+        "source_row_id": 34,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 99,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "Born into a Parisian legal family, he absorbed his father’s staunch republicanism and his mother’s gentler sensibility, learning to balance reason with feeling.",
+    "claims": [
+      {
+        "claim_id": "R99_C1",
+        "claim_text": "He was born into a Parisian legal family.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 99,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R99_C2",
+        "claim_text": "He absorbed his father’s staunch republicanism.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 99,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R99_C3",
+        "claim_text": "He absorbed his mother’s gentler sensibility.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 99,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R99_C4",
+        "claim_text": "He learned to balance reason with feeling.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 99,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 123,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "In Rome he and Noirtier de Villefort studied Napoleon’s secret letters together, then quarrelled over whether to publish their contents.",
+    "claims": [
+      {
+        "claim_id": "R123_C1",
+        "claim_text": "He studied Napoleon’s secret letters in Rome.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 123,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R123_C2",
+        "claim_text": "He quarreled with Noirtier de Villefort over whether to publish the contents of the letters.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 123,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 116,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "In Lisbon he backed constitutionalist Prince Pedro, was branded a Jacobin plotter out to poison King John VI and fled conservatives’ pursuit.",
+    "claims": [
+      {
+        "claim_id": "R116_C1",
+        "claim_text": "He backed constitutionalist Prince Pedro.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 116,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R116_C2",
+        "claim_text": "He was branded a Jacobin plotter.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 116,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R116_C3",
+        "claim_text": "He fled conservatives’ pursuit.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 116,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 43,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "Suspected of colluding with the enemy, he panicked, slipped away in a lifeboat under darkness and fled to the Southern Hemisphere.",
+    "claims": [
+      {
+        "claim_id": "R43_C1",
+        "claim_text": "He was suspected of colluding with the enemy.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 43,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R43_C2",
+        "claim_text": "He panicked and fled.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 43,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R43_C3",
+        "claim_text": "He slipped away in a lifeboat under darkness.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 43,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R43_C4",
+        "claim_text": "He fled to the Southern Hemisphere.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 43,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 108,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "He married a gentle apolitical woman, hoping domestic peace would replace political strife, and pinned on his son Villefort the hope that the boy would carry his ideals forward.",
+    "claims": [
+      {
+        "claim_id": "R108_C1",
+        "claim_text": "He married a gentle apolitical woman.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 108,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R108_C2",
+        "claim_text": "He hoped domestic peace would replace political strife.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 108,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R108_C3",
+        "claim_text": "He pinned his hopes on his son Villefort to carry his ideals forward.",
+        "claim_type": "goal",
+        "strength": "strong",
+        "source_row_id": 108,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 128,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "His invisible-ink formula came from temple-mural restoration in India, first used to rescue local epics the colonists had defaced.",
+    "claims": [
+      {
+        "claim_id": "R128_C1",
+        "claim_text": "His invisible-ink formula came from temple-mural restoration in India.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 128,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R128_C2",
+        "claim_text": "He first used the invisible-ink formula to rescue local epics.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 128,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R128_C3",
+        "claim_text": "The local epics were defaced by colonists.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 128,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 29,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "The night before the mate was hanged he pressed a dagger engraved with his family crest into the boy’s hand.",
+    "claims": [
+      {
+        "claim_id": "R29_C1",
+        "claim_text": "The mate was hanged.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 29,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R29_C2",
+        "claim_text": "The mate pressed a dagger into the boy's hand.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 29,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R29_C3",
+        "claim_text": "The dagger was engraved with the mate's family crest.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 29,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 69,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "At seventeen he was poisoned by an uncle during a succession struggle; manuka-bark saved him and left his nature darker. To obtain powder against the colonists he led thirty warriors against the French merchantman Amethyst, seized flint-lock muskets and picked up basic French, then discovered the captain selling Maori slaves and sacrificed every prisoner to the volcano-god.",
+    "claims": [
+      {
+        "claim_id": "R69_C1",
+        "claim_text": "He was poisoned by an uncle during a succession struggle at the age of seventeen.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R69_C2",
+        "claim_text": "Manuka-bark saved him after he was poisoned.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R69_C3",
+        "claim_text": "His nature became darker after being saved by manuka-bark.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R69_C4",
+        "claim_text": "He led thirty warriors against the French merchantman Amethyst.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R69_C5",
+        "claim_text": "He seized flint-lock muskets from the French merchantman Amethyst.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R69_C6",
+        "claim_text": "He picked up basic French during his encounter with the French merchantman.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R69_C7",
+        "claim_text": "He discovered the captain of the Amethyst was selling Maori slaves.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R69_C8",
+        "claim_text": "He sacrificed every prisoner to the volcano-god.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 69,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 50,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "He saved an old shepherd bitten by a viper; in gratitude the man gave him a secret map of pampas water-holes and taught him that a guide’s duty is to keep life moving.",
+    "claims": [
+      {
+        "claim_id": "R50_C1",
+        "claim_text": "He saved an old shepherd bitten by a viper.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 50,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R50_C2",
+        "claim_text": "The old shepherd gave him a secret map of pampas water-holes.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 50,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R50_C3",
+        "claim_text": "The old shepherd taught him that a guide’s duty is to keep life moving.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 50,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 5,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "During an Algerian geological survey he shielded a box of specimens in a sand-storm, was struck on the head and afterwards often mixed up dates and directions.",
+    "claims": [
+      {
+        "claim_id": "R5_C1",
+        "claim_text": "The character was involved in an Algerian geological survey.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 5,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R5_C2",
+        "claim_text": "The character shielded a box of specimens during a sand-storm.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 5,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R5_C3",
+        "claim_text": "The character was struck on the head during the sand-storm.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 5,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R5_C4",
+        "claim_text": "The character often mixes up dates and directions.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 5,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 39,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "After discharge he adopted the alias Ben Joyce and shipped on the Liverpool–Lisbon trader, forming a mentor-friend bond with Captain Dewey and second mate Eddie.",
+    "claims": [
+      {
+        "claim_id": "R39_C1",
+        "claim_text": "The character adopted the alias Ben Joyce after discharge.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 39,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R39_C2",
+        "claim_text": "The character shipped on the Liverpool–Lisbon trader.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 39,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R39_C3",
+        "claim_text": "The character formed a mentor-friend bond with Captain Dewey.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 39,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R39_C4",
+        "claim_text": "The character formed a mentor-friend bond with second mate Eddie.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 39,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 19,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "Because he spoke both French and English he was posted to a Mediterranean merchant fleet where he learned basic seamanship and celestial navigation.",
+    "claims": [
+      {
+        "claim_id": "R19_C1",
+        "claim_text": "He spoke both French and English.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 19,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R19_C2",
+        "claim_text": "He was posted to a Mediterranean merchant fleet.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 19,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R19_C3",
+        "claim_text": "He learned basic seamanship.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 19,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R19_C4",
+        "claim_text": "He learned celestial navigation.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 19,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 113,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "Born in Parma to a theological family—his father studied ancient manuscripts, his mother wrote poetry in several tongues.",
+    "claims": [
+      {
+        "claim_id": "R113_C1",
+        "claim_text": "The character was born in Parma.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 113,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R113_C2",
+        "claim_text": "The character's father studied ancient manuscripts.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 113,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R113_C3",
+        "claim_text": "The character's mother wrote poetry in several tongues.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 113,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R113_C4",
+        "claim_text": "The character comes from a theological family.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 113,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 139,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "Enlightenment ideals of liberty, equality and fraternity sustained him, turning even the dungeon into a classroom for hope.",
+    "claims": [
+      {
+        "claim_id": "R139_C1",
+        "claim_text": "The character is influenced by Enlightenment ideals.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 139,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R139_C2",
+        "claim_text": "The character values liberty.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 139,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R139_C3",
+        "claim_text": "The character values equality.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 139,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R139_C4",
+        "claim_text": "The character values fraternity.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 139,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R139_C5",
+        "claim_text": "The character perceives the dungeon as a classroom for hope.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 139,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 71,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "During the north-island war he let troops burn an empty village, lured them into a swamp and battered them with captured European cannon; the victory won him the name “Bone-Eater,” but shrapnel crippled his left leg and he thereafter leaned on a peach-wood staff carved with sea-monster totems.",
+    "claims": [
+      {
+        "claim_id": "R71_C1",
+        "claim_text": "He let troops burn an empty village during the north-island war.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 71,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R71_C2",
+        "claim_text": "He lured troops into a swamp during the north-island war.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 71,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R71_C3",
+        "claim_text": "He battered troops with captured European cannon during the north-island war.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 71,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R71_C4",
+        "claim_text": "He won the name 'Bone-Eater' after his victory in the north-island war.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 71,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R71_C5",
+        "claim_text": "Shrapnel crippled his left leg during the north-island war.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 71,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R71_C6",
+        "claim_text": "He leans on a peach-wood staff carved with sea-monster totems.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 71,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 26,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "Born in Liverpool’s slums to an alcoholic sailor father and a mother who died of tuberculosis while he was young, he watched his father be transported for smuggling and then endured an orphanage where nuns pilfered relief supplies, teaching him to despise authority.",
+    "claims": [
+      {
+        "claim_id": "R26_C1",
+        "claim_text": "The character was born in Liverpool's slums.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 26,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R26_C2",
+        "claim_text": "The character's father was an alcoholic sailor.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 26,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R26_C3",
+        "claim_text": "The character's mother died of tuberculosis when he was young.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 26,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R26_C4",
+        "claim_text": "The character watched his father be transported for smuggling.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 26,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R26_C5",
+        "claim_text": "The character endured an orphanage.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 26,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R26_C6",
+        "claim_text": "Nuns in the orphanage pilfered relief supplies.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 26,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R26_C7",
+        "claim_text": "The character learned to despise authority.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 26,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 117,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "While escaping he hid lifetime research manuscripts in a Madeira monastery cellar—the eventual clue to Monte Cristo’s treasure.",
+    "claims": [
+      {
+        "claim_id": "R117_C1",
+        "claim_text": "He hid lifetime research manuscripts in a Madeira monastery cellar.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 117,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R117_C2",
+        "claim_text": "The manuscripts are the eventual clue to Monte Cristo’s treasure.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 117,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 6,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "In a Marseille waterfront bar he met young Captain Grant; a fierce argument over Magellan Strait tides almost came to blows, but ended in mutual respect and an exchange of pocket-watches.",
+    "claims": [
+      {
+        "claim_id": "R6_C1",
+        "claim_text": "The character met young Captain Grant in a Marseille waterfront bar.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 6,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R6_C2",
+        "claim_text": "The character had a fierce argument with Captain Grant over Magellan Strait tides.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 6,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R6_C3",
+        "claim_text": "The argument between the character and Captain Grant almost came to blows.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 6,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R6_C4",
+        "claim_text": "The argument between the character and Captain Grant ended in mutual respect.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 6,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R6_C5",
+        "claim_text": "The character exchanged pocket-watches with Captain Grant.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 6,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 76,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "He carried a European pocket-watch taken from the French mate, its inner lid holding a lock of Julia’s hair, which explained both his grasp of mechanical time and his disgust for Christian objects.",
+    "claims": [
+      {
+        "claim_id": "R76_C1",
+        "claim_text": "He carries a European pocket-watch.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 76,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R76_C2",
+        "claim_text": "The pocket-watch was taken from a French mate.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 76,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R76_C3",
+        "claim_text": "The inner lid of the pocket-watch holds a lock of Julia’s hair.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 76,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R76_C4",
+        "claim_text": "He has a grasp of mechanical time.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 76,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R76_C5",
+        "claim_text": "He has a disgust for Christian objects.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 76,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 17,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "His father died early; his mother remarried a French officer, so the boy grew up fluent in English and French, later adding Spanish from an English tutor.",
+    "claims": [
+      {
+        "claim_id": "R17_C1",
+        "claim_text": "His father died early.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 17,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R17_C2",
+        "claim_text": "His mother remarried a French officer.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 17,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R17_C3",
+        "claim_text": "He grew up fluent in English.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 17,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R17_C4",
+        "claim_text": "He grew up fluent in French.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 17,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R17_C5",
+        "claim_text": "He later added Spanish from an English tutor.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 17,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 20,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "After a failed attempt to save a drowning comrade he was injured; the naval commander’s praise when he recovered left him with a strong sense of duty toward rescue.",
+    "claims": [
+      {
+        "claim_id": "R20_C1",
+        "claim_text": "The character attempted to save a drowning comrade.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 20,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R20_C2",
+        "claim_text": "The character was injured during the attempt to save his comrade.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 20,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R20_C3",
+        "claim_text": "The character received praise from a naval commander after recovering from his injuries.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 20,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R20_C4",
+        "claim_text": "The character has a strong sense of duty toward rescue.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 20,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 10,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "While recording thirty-two dialects along the Murray River he was expelled by British colonists; after his notes were burned he vowed to “measure every hidden truth with my own feet.”",
+    "claims": [
+      {
+        "claim_id": "R10_C1",
+        "claim_text": "He recorded thirty-two dialects along the Murray River.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 10,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R10_C2",
+        "claim_text": "He was expelled by British colonists.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 10,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R10_C3",
+        "claim_text": "His notes were burned.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 10,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R10_C4",
+        "claim_text": "He vowed to measure every hidden truth with his own feet.",
+        "claim_type": "goal",
+        "strength": "weak",
+        "source_row_id": 10,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 122,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "At a Vienna-congress salon he briefly watched young prosecutor Villefort tamper with evidence against an Italian revolutionary.",
+    "claims": [
+      {
+        "claim_id": "R122_C1",
+        "claim_text": "The character watched prosecutor Villefort tamper with evidence.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 122,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R122_C2",
+        "claim_text": "The tampering involved evidence against an Italian revolutionary.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 122,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R122_C3",
+        "claim_text": "The event took place at a Vienna-congress salon.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 122,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 62,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "Loss turned him taciturn, acting more than speaking; he felt deep pity for sufferers and stayed calmly watchful toward oppressors.",
+    "claims": [
+      {
+        "claim_id": "R62_C1",
+        "claim_text": "Loss turned him taciturn.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 62,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R62_C2",
+        "claim_text": "He acts more than he speaks.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 62,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R62_C3",
+        "claim_text": "He feels deep pity for sufferers.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 62,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R62_C4",
+        "claim_text": "He stays calmly watchful toward oppressors.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 62,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 36,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "Ritual disguise: the Bible-quoting habit he had picked up as a mission pupil became a mask for his emotions.",
+    "claims": [
+      {
+        "claim_id": "R36_C1",
+        "claim_text": "The character has a habit of quoting the Bible.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 36,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R36_C2",
+        "claim_text": "The character picked up the Bible-quoting habit while being a mission pupil.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 36,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R36_C3",
+        "claim_text": "The character uses Bible quoting as a mask for his emotions.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 36,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 73,
+    "book_name": "in search of the castaways",
+    "char": "Kai-Koumou",
+    "original_content": "Finding missionaries wrapping opium in Bible pages, he ordered every book burned except the sheepskin map showing ancestral migration routes.",
+    "claims": [
+      {
+        "claim_id": "R73_C1",
+        "claim_text": "He ordered every book burned except the sheepskin map.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 73,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R73_C2",
+        "claim_text": "The missionaries were wrapping opium in Bible pages.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 73,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      },
+      {
+        "claim_id": "R73_C3",
+        "claim_text": "He values ancestral migration routes.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 73,
+        "source_book": "in search of the castaways",
+        "source_char": "Kai-Koumou"
+      }
+    ]
+  },
+  {
+    "row_id": 98,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "Hidden Waterloo-era diplomatic letters in his study ensured that political foes dared not silence him, explaining how he could still shield Valentine after losing the power of speech.",
+    "claims": [
+      {
+        "claim_id": "R98_C1",
+        "claim_text": "He possesses hidden diplomatic letters from the Waterloo era.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 98,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R98_C2",
+        "claim_text": "The hidden letters prevent his political foes from silencing him.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 98,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R98_C3",
+        "claim_text": "He lost the power of speech.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 98,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R98_C4",
+        "claim_text": "He is able to shield Valentine despite losing the power of speech.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 98,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 25,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "On the eve of sailing aboard Duncan he met ex-General von Wallace and obtained notes on South-American inland geography and native customs.",
+    "claims": [
+      {
+        "claim_id": "R25_C1",
+        "claim_text": "The character met ex-General von Wallace on the eve of sailing aboard Duncan.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 25,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R25_C2",
+        "claim_text": "The character obtained notes on South-American inland geography.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 25,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R25_C3",
+        "claim_text": "The character obtained notes on native customs.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 25,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 120,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "He invented a “salt-blood” ink that revealed under heat, used it to help a Corsican patriot escape, and was transferred to the more secure Château d’If for the trouble.",
+    "claims": [
+      {
+        "claim_id": "R120_C1",
+        "claim_text": "He invented a 'salt-blood' ink that revealed under heat.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 120,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R120_C2",
+        "claim_text": "He used the 'salt-blood' ink to help a Corsican patriot escape.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 120,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R120_C3",
+        "claim_text": "He was transferred to the more secure Château d’If for the trouble.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 120,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 105,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "He became head of a clandestine anti-Bonaparte society, organising underground actions to sap the Emperor’s support.",
+    "claims": [
+      {
+        "claim_id": "R105_C1",
+        "claim_text": "He became head of a clandestine anti-Bonaparte society.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 105,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R105_C2",
+        "claim_text": "He organized underground actions to sap the Emperor’s support.",
+        "claim_type": "goal",
+        "strength": "strong",
+        "source_row_id": 105,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 57,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "Early trauma: at seven his father vanished in a local uprising, at nine his mother died of illness; a banished Jesuit, Father Leclere, raised him in a mountain mission.",
+    "claims": [
+      {
+        "claim_id": "R57_C1",
+        "claim_text": "The character's father vanished during a local uprising when he was seven years old.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 57,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R57_C2",
+        "claim_text": "The character's mother died of illness when he was nine years old.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 57,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R57_C3",
+        "claim_text": "The character was raised by Father Leclere, a banished Jesuit.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 57,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R57_C4",
+        "claim_text": "The character was raised in a mountain mission.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 57,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 106,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "At a society meeting he met Fernand; though on opposite sides they used each other—Noirtier exploiting Fernand’s military information.",
+    "claims": [
+      {
+        "claim_id": "R106_C1",
+        "claim_text": "Noirtier met Fernand at a society meeting.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 106,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R106_C2",
+        "claim_text": "Noirtier and Fernand were on opposite sides.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 106,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R106_C3",
+        "claim_text": "Noirtier exploited Fernand's military information.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 106,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 118,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "French gendarmes seized him at Toulon, accusing him of planning to bomb Bourbon restoration festivities; the real motive was that his code-breaking threatened a cardinal’s secret correspondence.",
+    "claims": [
+      {
+        "claim_id": "R118_C1",
+        "claim_text": "He was seized by French gendarmes at Toulon.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 118,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R118_C2",
+        "claim_text": "He was accused of planning to bomb Bourbon restoration festivities.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 118,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R118_C3",
+        "claim_text": "His code-breaking threatened a cardinal’s secret correspondence.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 118,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R118_C4",
+        "claim_text": "The real motive for his seizure was related to his code-breaking.",
+        "claim_type": "background",
+        "strength": "weak",
+        "source_row_id": 118,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 126,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "His sister was burned as a witch for spurning a nobleman; the injustice fed a lifelong hatred of institutional rot.",
+    "claims": [
+      {
+        "claim_id": "R126_C1",
+        "claim_text": "His sister was burned as a witch.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 126,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R126_C2",
+        "claim_text": "His sister spurned a nobleman.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 126,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R126_C3",
+        "claim_text": "He has a lifelong hatred of institutional rot.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 126,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R126_C4",
+        "claim_text": "The injustice of his sister's death fed his hatred.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 126,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 4,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "Sitting in on lectures uninvited, he was thrown out after shouting “The secret is on the 37th southern parallel!” while the professor explained Earth’s equatorial bulge.",
+    "claims": [
+      {
+        "claim_id": "R4_C1",
+        "claim_text": "He sat in on lectures uninvited.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 4,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R4_C2",
+        "claim_text": "He was thrown out of the lecture.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 4,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R4_C3",
+        "claim_text": "He shouted during the lecture.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 4,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R4_C4",
+        "claim_text": "He shouted 'The secret is on the 37th southern parallel!'",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 4,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R4_C5",
+        "claim_text": "He interrupted the professor while explaining Earth's equatorial bulge.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 4,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 125,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "In India he watched British troops crush a rising; to spare the rebel leader further torture he gave the man a merciful death, shaping his ethic of “killing when kindness demands it.”",
+    "claims": [
+      {
+        "claim_id": "R125_C1",
+        "claim_text": "He watched British troops crush a rising in India.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 125,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R125_C2",
+        "claim_text": "He gave the rebel leader a merciful death to spare him further torture.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 125,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R125_C3",
+        "claim_text": "His ethic is shaped by the belief of 'killing when kindness demands it.'",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 125,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 40,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "Skilled in shipboard medicine, he secretly stitched soldiers’ wounds yet distrusted shipmates, keeping a mental log and cultivating a “save-yourself-first” instinct.",
+    "claims": [
+      {
+        "claim_id": "R40_C1",
+        "claim_text": "He is skilled in shipboard medicine.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 40,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R40_C2",
+        "claim_text": "He secretly stitched soldiers’ wounds.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 40,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R40_C3",
+        "claim_text": "He distrusted his shipmates.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 40,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R40_C4",
+        "claim_text": "He kept a mental log.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 40,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R40_C5",
+        "claim_text": "He cultivated a 'save-yourself-first' instinct.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 40,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 96,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "When he saw that Valentine had inherited his trembling hands he began training her to communicate by eye movement (1819); after his own paralysis the method evolved into a blink-code.",
+    "claims": [
+      {
+        "claim_id": "R96_C1",
+        "claim_text": "Valentine inherited his trembling hands.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 96,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R96_C2",
+        "claim_text": "He began training Valentine to communicate by eye movement.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 96,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R96_C3",
+        "claim_text": "His method of communication evolved into a blink-code after his paralysis.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 96,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 45,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "Watching natives slaughtered in a raid re-awakened his conscience: he cached weapons, torched the trader and raised a stone marker beside the blaze to record his regret and repentance.",
+    "claims": [
+      {
+        "claim_id": "R45_C1",
+        "claim_text": "He witnessed natives being slaughtered in a raid.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 45,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R45_C2",
+        "claim_text": "The experience of witnessing the slaughter re-awakened his conscience.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 45,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R45_C3",
+        "claim_text": "He cached weapons after witnessing the slaughter.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 45,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R45_C4",
+        "claim_text": "He torched the trader as an act of regret and repentance.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 45,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R45_C5",
+        "claim_text": "He raised a stone marker beside the blaze to record his regret and repentance.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 45,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 54,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "He briefly loved Chilean doctor Mariana, who wanted him to settle down but was refused; she died nursing cholera-stricken Indians. When he burned her belongings he kept the brass compass she had given him.",
+    "claims": [
+      {
+        "claim_id": "R54_C1",
+        "claim_text": "He briefly loved a Chilean doctor named Mariana.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 54,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R54_C2",
+        "claim_text": "Mariana wanted him to settle down.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 54,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R54_C3",
+        "claim_text": "He refused Mariana's request to settle down.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 54,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R54_C4",
+        "claim_text": "Mariana died while nursing cholera-stricken Indians.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 54,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R54_C5",
+        "claim_text": "He burned Mariana's belongings.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 54,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R54_C6",
+        "claim_text": "He kept the brass compass that Mariana had given him.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 54,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 8,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "While being helped by a native tribe he won their trust by sketching star-maps and in return learned tracking techniques and herbal lore.",
+    "claims": [
+      {
+        "claim_id": "R8_C1",
+        "claim_text": "The character won the trust of a native tribe.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 8,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R8_C2",
+        "claim_text": "The character sketched star-maps.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 8,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R8_C3",
+        "claim_text": "The character learned tracking techniques from the native tribe.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 8,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R8_C4",
+        "claim_text": "The character learned herbal lore from the native tribe.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 8,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 32,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "During clashes between tribe and settlers he steered both sides toward mutual ruin, then welded the survivors into an underground intelligence web that straddled the two worlds.",
+    "claims": [
+      {
+        "claim_id": "R32_C1",
+        "claim_text": "He steered both the tribe and settlers toward mutual ruin.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 32,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R32_C2",
+        "claim_text": "He welded the survivors into an underground intelligence web.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 32,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R32_C3",
+        "claim_text": "The underground intelligence web straddled the two worlds of the tribe and settlers.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 32,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 14,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "Mutual recognition with Major McNabbs: both had lived among the Charrúa and confirmed their identities by exchanging certain hand signs.",
+    "claims": [
+      {
+        "claim_id": "R14_C1",
+        "claim_text": "The character has lived among the Charrúa.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 14,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R14_C2",
+        "claim_text": "The character confirmed their identity by exchanging certain hand signs with Major McNabbs.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 14,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R14_C3",
+        "claim_text": "The character recognizes Major McNabbs.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 14,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 63,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "With the rescue squad he learned enough nautical English to converse with Captain Horace and the sailors.",
+    "claims": [
+      {
+        "claim_id": "R63_C1",
+        "claim_text": "He learned enough nautical English to converse with Captain Horace.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 63,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R63_C2",
+        "claim_text": "He was part of a rescue squad.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 63,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  },
+  {
+    "row_id": 41,
+    "book_name": "in search of the castaways",
+    "char": "Tom Ayrton/Ben Joyce",
+    "original_content": "In Lisbon he unwittingly helped a black-marketeer dodge duty, was introduced to Duncan’s smuggling ring and, using his sea-craft, slipped past patrols several times; guilt nibbled at him yet profit lured him deeper.",
+    "claims": [
+      {
+        "claim_id": "R41_C1",
+        "claim_text": "He helped a black-marketeer dodge duty in Lisbon.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 41,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R41_C2",
+        "claim_text": "He was introduced to Duncan’s smuggling ring.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 41,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R41_C3",
+        "claim_text": "He used his sea-craft to slip past patrols several times.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 41,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R41_C4",
+        "claim_text": "He felt guilt about his actions.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 41,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      },
+      {
+        "claim_id": "R41_C5",
+        "claim_text": "He was lured deeper into smuggling by profit.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 41,
+        "source_book": "in search of the castaways",
+        "source_char": "Tom Ayrton/Ben Joyce"
+      }
+    ]
+  },
+  {
+    "row_id": 23,
+    "book_name": "in search of the castaways",
+    "char": "Jacques Paganel",
+    "original_content": "After his mother died she entrusted him with the care of his toddler half-brother; the child was later taken to Europe by the French stepfather and never heard from again, leaving Paganel with a lifelong dread of “separation by life and death.”",
+    "claims": [
+      {
+        "claim_id": "R23_C1",
+        "claim_text": "Paganel's mother died.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 23,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R23_C2",
+        "claim_text": "Paganel was entrusted with the care of his toddler half-brother.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 23,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R23_C3",
+        "claim_text": "Paganel's half-brother was taken to Europe by the French stepfather.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 23,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R23_C4",
+        "claim_text": "Paganel never heard from his half-brother again.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 23,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      },
+      {
+        "claim_id": "R23_C5",
+        "claim_text": "Paganel has a lifelong dread of separation by life and death.",
+        "claim_type": "trait",
+        "strength": "weak",
+        "source_row_id": 23,
+        "source_book": "in search of the castaways",
+        "source_char": "Jacques Paganel"
+      }
+    ]
+  },
+  {
+    "row_id": 90,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "To obtain royalist intelligence from the Vendée he married Éloïse, daughter of a ruined local noble (1800); when he learned she secretly backed the Chouans he arranged her “accidental” drowning (1802).",
+    "claims": [
+      {
+        "claim_id": "R90_C1",
+        "claim_text": "The character married Éloïse in 1800.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 90,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R90_C2",
+        "claim_text": "Éloïse was the daughter of a ruined local noble.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 90,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R90_C3",
+        "claim_text": "The character learned that Éloïse secretly backed the Chouans.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 90,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R90_C4",
+        "claim_text": "The character arranged Éloïse's accidental drowning in 1802.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 90,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 100,
+    "book_name": "the count of monte cristo",
+    "char": "Noirtier",
+    "original_content": "Growing up in Paris he devoured Voltaire and Rousseau, burning with enthusiasm for liberty and equality.",
+    "claims": [
+      {
+        "claim_id": "R100_C1",
+        "claim_text": "The character grew up in Paris.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 100,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R100_C2",
+        "claim_text": "The character read works by Voltaire.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 100,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R100_C3",
+        "claim_text": "The character read works by Rousseau.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 100,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R100_C4",
+        "claim_text": "The character has enthusiasm for liberty.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 100,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      },
+      {
+        "claim_id": "R100_C5",
+        "claim_text": "The character has enthusiasm for equality.",
+        "claim_type": "belief",
+        "strength": "weak",
+        "source_row_id": 100,
+        "source_book": "the count of monte cristo",
+        "source_char": "Noirtier"
+      }
+    ]
+  },
+  {
+    "row_id": 138,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "Long political warfare severed him from his family; the once-noble house declined and could offer no help.",
+    "claims": [
+      {
+        "claim_id": "R138_C1",
+        "claim_text": "Long political warfare severed him from his family.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 138,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R138_C2",
+        "claim_text": "His once-noble house declined.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 138,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R138_C3",
+        "claim_text": "His family could offer no help.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 138,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 130,
+    "book_name": "the count of monte cristo",
+    "char": "Faria",
+    "original_content": "What seemed an epileptic fit was in fact sudden death from years of drinking prison water laced with lead.",
+    "claims": [
+      {
+        "claim_id": "R130_C1",
+        "claim_text": "The character died suddenly.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 130,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R130_C2",
+        "claim_text": "The character had a history of drinking prison water.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 130,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R130_C3",
+        "claim_text": "The prison water was laced with lead.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 130,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R130_C4",
+        "claim_text": "The character's death was caused by years of drinking contaminated water.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 130,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      },
+      {
+        "claim_id": "R130_C5",
+        "claim_text": "The character experienced an epileptic fit before death.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 130,
+        "source_book": "the count of monte cristo",
+        "source_char": "Faria"
+      }
+    ]
+  },
+  {
+    "row_id": 48,
+    "book_name": "in search of the castaways",
+    "char": "Thalcave",
+    "original_content": "Passing as a half-caste gaucho he worked on a ranch, picked up Spanish and the settlers’ rules, yet guarded his tribe’s herb lore and nature beliefs.",
+    "claims": [
+      {
+        "claim_id": "R48_C1",
+        "claim_text": "The character worked on a ranch.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 48,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R48_C2",
+        "claim_text": "The character is a half-caste gaucho.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 48,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R48_C3",
+        "claim_text": "The character picked up Spanish.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 48,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R48_C4",
+        "claim_text": "The character learned the settlers’ rules.",
+        "claim_type": "background",
+        "strength": "strong",
+        "source_row_id": 48,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R48_C5",
+        "claim_text": "The character guards his tribe’s herb lore.",
+        "claim_type": "trait",
+        "strength": "strong",
+        "source_row_id": 48,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      },
+      {
+        "claim_id": "R48_C6",
+        "claim_text": "The character holds nature beliefs.",
+        "claim_type": "belief",
+        "strength": "strong",
+        "source_row_id": 48,
+        "source_book": "in search of the castaways",
+        "source_char": "Thalcave"
+      }
+    ]
+  }
+]
